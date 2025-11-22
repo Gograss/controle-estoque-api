@@ -1,0 +1,41 @@
+### Build Artifacts ###
+# Ignora a pasta de saída do Maven
+/target/
+# Ignora o JAR final
+*.jar
+*.war
+
+### Maven Wrapper ###
+.mvn/wrapper/maven-wrapper.jar
+
+### STS/Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+# Adiciona o arquivo de cache de compilação
+/bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans & VS Code ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+.vscode/
+
+### Java ###
+# Ignora arquivos de classes compiladas
+*.class
+# Arquivos de log gerados
+*.log
